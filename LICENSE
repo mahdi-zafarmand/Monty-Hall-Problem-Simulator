@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
 Copyright (c) 2026 mahdi-zafarmand
+=======
+Copyright (c) 2026 Monty Hall Problem Simulator
+>>>>>>> f66c2d6 (Initial commit: Monty Hall Problem Simulator)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
